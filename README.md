@@ -4,6 +4,8 @@
 
 A full moon stays still while ten different flowers open behind it, one on every beat.
 
+[Watch the reel on Instagram](https://www.instagram.com/reel/DhalVWRxZnY/)
+
 ## Run it
 
 1. Install [Python](https://www.python.org/downloads/).
